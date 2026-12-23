@@ -22,7 +22,7 @@
   "devDependencies": {
     "@types/node": "^20.11.0",
     "n8n-workflow": "*",
-    "typescript": "^5.3.3"
+    "typescript": "^7.1.2"
   },
   "n8n": {
     "n8nNodesApiVersion": 1,
