@@ -20,7 +20,7 @@
     "build": "tsc && gulp build:icons || cp nodes/ToHex/hex.svg dist/nodes/ToHex/"
   },
   "devDependencies": {
-    "@types/node": "^20.11.0",
+    "@types/node": "^26.6.12",
     "n8n-workflow": "*",
     "typescript": "^5.3.3"
   },
